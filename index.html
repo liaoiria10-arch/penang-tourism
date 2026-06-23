@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Discover Penang - Malaysia Tourism</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f5fdfb;
+color:#333;
+}
+
+/* Navigation */
+
+nav{
+background:linear-gradient(90deg,#0077b6,#00b894);
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.logo{
+color:white;
+font-size:24px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+color:#dff9fb;
+}
+
+/* Hero */
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.5);
+padding:30px;
+border-radius:15px;
+color:white;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+}
+
+/* Search */
+
+.search-section{
+padding:50px;
+text-align:center;
+}
+
+.search-box{
+width:60%;
+padding:12px;
+font-size:18px;
+border:2px solid #00b894;
+border-radius:10px;
+}
+
+/* Cards */
+
+.section{
+padding:60px 50px;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+color:#0077b6;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card-content h3{
+color:#0077b6;
+margin-bottom:10px;
+}
+
+.btn{
+display:inline-block;
+margin-top:10px;
+padding:10px 18px;
+background:#00b894;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+/* Contact */
+
+.contact{
+background:#0077b6;
+color:white;
+padding:60px;
+text-align:center;
+}
+
+.contact h2{
+margin-bottom:20px;
+}
+
+/* Footer */
+
+footer{
+background:#003566;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Discover Penang</div>
+
+<ul>
+<li>Home</li>
+<li>Attractions</li>
+<li>Food</li>
+<li>Culture</li>
+<li>Contact</li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Welcome to Penang</h1>
+<p>The Pearl of the Orient</p >
+</div>
+</section>
+
+<section class="search-section">
+<h2>Search Attractions</h2>
+<br>
+<input type="text" class="search-box"
+placeholder="Search Penang attractions..."
+onkeyup="searchCards(this.value)">
+</section>
+
+<section class="section" id="attractions">
+<h2>Top Attractions</h2>
+
+<div class="cards">
+
+<div class="card">
+< img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963">
+<div class="card-content">
+<h3>George Town Heritage</h3>
+<p>UNESCO World Heritage Site famous for street art and history.</p >
+Explore
+</div>
+</div>
+
+<div class="card">
+< img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<div class="card-content">
+<h3>Penang Hill</h3>
+<p>Enjoy breathtaking panoramic views of Penang Island.</p >
+Explore
+</div>
+</div>
+
+<div class="card">
+< img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<div class="card-content">
+<h3>Batu Ferringhi</h3>
+<p>One of Malaysia's most popular beach destinations.</p >
+Explore
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="food">
+<h2>Food Paradise</h2>
+
+<div class="cards">
+
+<div class="card">
+< img src="https://images.unsplash.com/photo-1512058564366-c9e3e046a2a1">
+<div class="card-content">
+<h3>Char Kway Teow</h3>
+<p>Penang's most iconic stir-fried noodle dish.</p >
+</div>
+</div>
+
+<div class="card">
+< img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<div class="card-content">
+<h3>Penang Laksa</h3>
+<p>World-famous spicy and sour fish noodle soup.</p >
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="culture">
+<h2>Culture & Heritage</h2>
+
+<div class="cards">
+
+<div class="card">
+< img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5ce">
+<div class="card-content">
+<h3>Street Art</h3>
+<p>Explore murals and creative artworks around George Town.</p >
+</div>
+</div>
+
+<div class="card">
+< img src="https://images.unsplash.com/photo-1517760444937-f6397edcbbcd">
+<div class="card-content">
+<h3>Traditional Temples</h3>
+<p>Experience Penang's multicultural heritage.</p >
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>Phone: +60 1114274769</p >
+
+<br>
+
+<p>Email: iria12355@outlook.com</p >
+
+<br>
+
+<p>
+Universiti Sains Malaysia (USM),
+11800 Gelugor,
+Penang, Malaysia
+</p >
+
+</section>
+
+<footer>
+© 2026 Discover Penang Tourism Guide
+</footer>
+
+<script>
+
+function searchCards(keyword){
+
+let cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+
+let text=card.innerText.toLowerCase();
+
+if(text.includes(keyword.toLowerCase())){
+card.style.display="block";
+}else{
+card.style.display="none";
+}
+
+});
+
+}
+
+</script>
+
+</body>
+</html>
